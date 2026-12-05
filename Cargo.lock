@@ -1099,9 +1099,9 @@ checksum = "117240f60069e65410b3ae1bb213295bd828f707b5bec6596a1afc8793ce0cbc"
 
 [[package]]
 name = "duck_back"
-version = "1.4.0"
+version = "1.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ee2992f13307eb8f0e62bca1eb081e11e09c5c7bd39da896e4a470e027301cb6"
+checksum = "c235cb419a20d6d99b4e99781553a78920951d045cd0d44a200efc265b38f730"
 dependencies = [
  "tracing",
 ]
